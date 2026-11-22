@@ -418,6 +418,7 @@ export const anime: readonly (readonly [tier: Tier, meaning: string, titles: rea
         "My Status as an Assassin Obviously Exceeds the Hero’s",
         "I Parry Everything",
         "The Exiled Heavy Knight Knows How to Game the System",
+        "The Seven Deadly Sins",
       ],
     ],
     [
