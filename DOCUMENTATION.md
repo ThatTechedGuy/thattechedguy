@@ -103,7 +103,7 @@ The Stack section is three S to D tier lists: languages, frameworks and runtimes
 
 | What                                                         | Where                                                                       |
 | ------------------------------------------------------------ | --------------------------------------------------------------------------- |
-| Copy: tier lists and takes, gear, hobbies                    | `projects/home/opinions/data.ts`                                            |
+| Copy: tier lists and takes, gear, hobbies, the anime tiers   | `projects/home/opinions/data.ts`                                            |
 | Sections                                                     | `projects/home/opinions/sections.tsx`                                       |
 | Madhubani-style art (motifs, the painting, the phone frieze) | `projects/home/opinions/art.ts`, rendered by `Madhubani.tsx`                |
 | Styles                                                       | `projects/home/styles/opinions.css` (the Try Yank pill lives in `rail.css`) |

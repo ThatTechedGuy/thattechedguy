@@ -1,6 +1,7 @@
 import icons from "../icons.svg";
 import { HoverCard } from "../islands/HoverCard";
 import {
+  anime,
   cloud,
   frameworks,
   gear,
@@ -181,6 +182,24 @@ export function Play() {
           </li>
         ))}
       </ul>
+      <div className="layer reveal">
+        <span className="label">Anime, tiered</span>
+        <ol className="tiers">
+          {anime.map(([tier, meaning, titles]) => (
+            <li key={tier} className={`tier t-${tier}`}>
+              <span className="tletter">
+                {tier}
+                <span className="label">{meaning}</span>
+              </span>
+              <ul className="tnames">
+                {titles.map((title) => (
+                  <li key={title}>{title}</li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ol>
+      </div>
     </section>
   );
 }

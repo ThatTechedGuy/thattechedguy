@@ -388,6 +388,71 @@ export const gear: readonly GearGroup[] = [
   },
 ];
 
+/** Anime watched, tiered. Within a tier, the order here is the order on the page. */
+export const anime: readonly (readonly [tier: Tier, meaning: string, titles: readonly string[]])[] =
+  [
+    [
+      "S",
+      "All-time favourites",
+      [
+        "Dragon Ball",
+        "Solo Leveling",
+        "Demon Slayer: Kimetsu no Yaiba",
+        "Death Parade",
+        "Black Clover",
+        "Wistoria: Wand and Sword",
+        "Mashle: Magic and Muscles",
+      ],
+    ],
+    [
+      "A",
+      "Binged it",
+      [
+        "Spy x Family",
+        "Jujutsu Kaisen",
+        "Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible",
+        "Failure Frame: I Became the Strongest and Annihilated Everything with Low-Level Spells",
+        "From Old Country Bumpkin to Master Swordsman",
+        "Berserk of Gluttony",
+        "Jack-of-All-Trades, Party of None",
+        "My Status as an Assassin Obviously Exceeds the Hero’s",
+        "I Parry Everything",
+        "The Exiled Heavy Knight Knows How to Game the System",
+      ],
+    ],
+    [
+      "B",
+      "Worth a watch",
+      [
+        "Black Summoner",
+        "One Punch Man",
+        "Death Note",
+        "Arifureta: From Commonplace to World’s Strongest",
+        "Kaiju No. 8",
+        "The Water Magician",
+        "The Wrong Way to Use Healing Magic",
+      ],
+    ],
+    [
+      "C",
+      "Only if bored",
+      [
+        "The Rising of the Shield Hero",
+        "The Faraway Paladin",
+        "Record of Ragnarok",
+        "Sword Art Online",
+        "Overlord",
+        "I Became a Legend After My 10 Year-Long Last Stand",
+        "The New Gate",
+      ],
+    ],
+    [
+      "D",
+      "Not for me",
+      ["Attack on Titan", "My Hero Academia", "That Time I Got Reincarnated as a Slime"],
+    ],
+  ];
+
 interface Hobby {
   motif: MotifId;
   name: string;
@@ -399,7 +464,7 @@ interface Hobby {
   /** A line under the list. */
   footnote?: string;
   note?: string;
-  size?: "big" | "span3";
+  size?: "big" | "wide" | "full";
 }
 
 export const hobbies: readonly Hobby[] = [
@@ -441,46 +506,30 @@ export const hobbies: readonly Hobby[] = [
     note: "The walls are part of the court. Still getting used to that.",
   },
   {
-    motif: "dragon",
-    name: "Dragons",
-    kind: "A soft spot",
-    note: "The Sicilian kind, and the fire-breathing kind.",
-  },
-  {
     motif: "wizard",
     name: "Harry Potter",
     kind: "Books and films",
     note: "Read more times than I’ll admit to.",
-  },
-  {
-    motif: "orb",
-    name: "Dragon Ball Z",
-    kind: "Anime",
-    note: "Where my idea of a training montage comes from.",
-  },
-  {
-    motif: "gate",
-    name: "Solo Leveling",
-    kind: "Manhwa and anime",
-    note: "The best levelling-up arc since Dragon Ball.",
   },
   { motif: "kolkata", name: "Kolkata", kind: "Place" },
   {
     motif: "five",
     name: "The number 5",
     kind: "Favourite number",
+    size: "wide",
   },
   {
     motif: "mocha",
     name: "Coffee",
     kind: "Fuel",
+    size: "wide",
     note: "A mocha with caramel and hazelnut syrup. Coke Zero when it’s not coffee o’clock.",
   },
   {
     motif: "sword",
     name: "Games",
     kind: "Controller in hand",
-    size: "span3",
+    size: "full",
     list: [
       ["Infinity Blade"],
       ["Critical Ops"],
