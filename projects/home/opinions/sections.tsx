@@ -1,12 +1,14 @@
 import icons from "../icons.svg";
 import { HoverCard } from "../islands/HoverCard";
 import {
+  aiTools,
   anime,
   cloud,
   frameworks,
   gear,
   hobbies,
   languages,
+  models,
   tiers,
   verdictNames,
   type Ranked,
@@ -93,7 +95,7 @@ function TierList({ label, items }: { label: string; items: readonly Ranked[] })
   );
 }
 
-/** The stack as three tier lists: languages, frameworks, and cloud and data. */
+/** The stack as tier lists: languages, frameworks, cloud and data, AI tools, and models. */
 export function Stack() {
   return (
     <section className="sec" id="stack" aria-labelledby="stack-h">
@@ -106,6 +108,8 @@ export function Stack() {
       <TierList label="Languages" items={languages} />
       <TierList label="Frameworks and runtimes" items={frameworks} />
       <TierList label="Cloud and data" items={cloud} />
+      <TierList label="AI tools" items={aiTools} />
+      <TierList label="Models for coding" items={models} />
     </section>
   );
 }

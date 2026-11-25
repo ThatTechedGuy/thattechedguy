@@ -339,6 +339,38 @@ export const cloud: readonly Ranked[] = [
   },
 ];
 
+/** Coding agents and editors, tiered the same way. */
+export const aiTools: readonly Ranked[] = [
+  {
+    name: "Claude Code",
+    tier: "S",
+    take: "The plugins make it. Skills, hooks, commands and MCP servers bundle up and install in one go, so the agent fits the codebase.",
+  },
+  {
+    name: "Amp",
+    tier: "S",
+    take: "The harness is the best there is. Subagents, threads and tools all work together, and it gets the most out of every model.",
+  },
+  { name: "Cursor", tier: "C", take: "Does the job." },
+  { name: "Codex", tier: "C", take: "Does the job." },
+  { name: "GitHub Copilot", tier: "C", take: "Does the job." },
+  { name: "Gemini CLI", tier: "C", take: "Does the job." },
+];
+
+/** Models for coding, tiered the same way. */
+export const models: readonly Ranked[] = [
+  { name: "Claude Opus", tier: "S", take: "The model I reach for first." },
+  { name: "Claude Fable", tier: "S", take: "For the hardest problems." },
+  { name: "GPT Astra", tier: "A", take: "Good when a problem needs deeper reasoning." },
+  { name: "GPT Sol", tier: "D", take: "Not for my code." },
+  { name: "Claude Sonnet", tier: "D", take: "Not for my code." },
+  { name: "Gemini", tier: "D", take: "Not for my code." },
+  { name: "Grok", tier: "D", take: "Not for my code." },
+  { name: "GLM", tier: "D", take: "Not for my code." },
+  { name: "Kimi", tier: "D", take: "Not for my code." },
+  { name: "DeepSeek", tier: "D", take: "Not for my code." },
+];
+
 /** What it all runs on: each row is a name, a line about it, and an optional verdict. */
 interface GearGroup {
   name: string;
