@@ -44,7 +44,11 @@ type IconId =
   | "prisma"
   | "mongoose"
   | "knexdotjs"
-  | "sequelize";
+  | "sequelize"
+  | "redis"
+  | "docker"
+  | "kubernetes"
+  | "googlecloud";
 
 type Verdict = "love" | "like" | "complicated" | "hate";
 
@@ -290,10 +294,22 @@ export const cloud: readonly Ranked[] = [
     take: "The database I reach for first.",
   },
   {
+    icon: "redis",
+    name: "Redis",
+    tier: "S",
+    take: "The cache, queue and pub/sub I reach for first.",
+  },
+  {
     icon: "sst",
     name: "SST",
     tier: "S",
     take: "Infrastructure that plugs straight into the codebase.",
+  },
+  {
+    icon: "docker",
+    name: "Docker",
+    tier: "S",
+    take: "Runs the same everywhere, from my laptop to production.",
   },
   {
     icon: "githubactions",
@@ -330,6 +346,18 @@ export const cloud: readonly Ranked[] = [
     name: "Terraform",
     tier: "C",
     take: "A lot to learn.",
+  },
+  {
+    icon: "kubernetes",
+    name: "Kubernetes",
+    tier: "D",
+    take: "Far more than most apps need.",
+  },
+  {
+    icon: "googlecloud",
+    name: "Google Cloud",
+    tier: "D",
+    take: "AWS does it all, and better.",
   },
   {
     icon: "mongodb",
