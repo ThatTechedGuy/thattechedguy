@@ -134,7 +134,7 @@ Nothing else changes.
 
 ## Deploying on Vercel
 
-Vercel detects `bun.lock` and installs and builds with Bun, with no extra settings.
+Vercel detects `bun.lock` and installs and builds with Bun. `vercel.json` sets `bunVersion` to `1.4.x`, so the server functions also run on Bun instead of Node.js. Vercel's Bun runtime is in beta and has no automatic source maps.
 
 1. Import the repository as a new project (framework: Next.js).
 2. In **Settings → Domains**, add `thattechedguy.com` (connected to Production) and `www.thattechedguy.com`.
